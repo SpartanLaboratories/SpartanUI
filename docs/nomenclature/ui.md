@@ -132,6 +132,7 @@ Composed from the basic elements. Each is named by what it does.
   | Term | Function | Built from |
   |------|----------|------------|
   | **ShareBar** | The parts of a total, each as long as its share of it. | a Group of Boxes in a row, one per part. |
+  | **PartitionBar** | A whole divided among nested parts, each a block as wide as its share of the whole, its own parts in a line under it. A ShareBar shows one level of parts; a PartitionBar shows the parts of the parts too. | a Group of Boxes in lines, one line per level of nesting, each Box under the part it belongs to. |
   | **SlotBar** | Outcomes out of a maximum, one slot each. | a Group of Boxes in a row, one per slot up to the maximum, each showing its outcome or left empty. |
   | **StatBar** | A value out of its total. | a Group of two Boxes: the whole, and over it the value's length. |
   | **StepBar** | The steps of a sequence in order, and where things stand: each step done, current or to come. | a Group of chevron-shaped Boxes in a row, one per step, each holding a Text label or none. |
@@ -170,3 +171,9 @@ Composed from the basic elements. Each is named by what it does.
 |------|----------|------------|
 | **Switch** | A two-state control that shows its state as a position: a knob on a track, at the side of the state shown. It is operable from the keyboard and exposed to assistive technology as a switch with its state. | a Group: the track (a rounded Box) and the knob (a round Box), interactive. The knob moves to the side of the state shown, sliding, or jumping when reduced motion is asked for. |
 | **Button** | A control that performs one action when activated. | a Box holding Text or an Image, interactive. |
+
+- Kinds of Button:
+
+  | Term | Function | Built from |
+  |------|----------|------------|
+  | **ToggleButton** | A Button that has states, shown by its background being lit or not; activating it changes the state. A Button of no kind has no state to show, and a Switch shows its state by the position of its knob, not by its background. | a Button whose Box is filled (lit) or not, by its state. |
